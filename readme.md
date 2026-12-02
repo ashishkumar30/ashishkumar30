@@ -2,7 +2,7 @@
 
 # Hi, I'm Ashish 👋
 <h4 align='center'>
-  Generative AI | Python Backend |Data Science | Machine Learning | Image Processing | Natural Language Processing | Competitive Programmer 
+  GenAI | Python Backend |Data Science | Machine Learning | Image Processing | Natural Language Processing | Competitive Programmer 
 </h4>
 
 <p align='center'>
