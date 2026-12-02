@@ -23,7 +23,7 @@
 
 ## About me
 <p>
-Hi, I am <b> Ashish, Backend technical Lead GenAI & Data Scientist </b>.
+Hi, I am <b> Ashish, Backend Technical Lead GenAI & Data Scientist </b>.
 
 With over 7 years of expertise in python backend, GenAI and data science, I am a proud graduate of the University Institute of Engineering and Technology-Main Campus, Kurukshetra University (Class of 2018). </b><br>
 
